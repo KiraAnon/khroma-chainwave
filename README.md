@@ -5,7 +5,7 @@
 [![Architecture](https://img.shields.io/badge/Embedding%20%26%20lm__head-0.00M%20(Zero%20Table)-0B7FAB)]()
 [![Attention](https://img.shields.io/badge/Softmax%20Self--Attention-Zero%20(Strictly%20O(N))-16A34A)]()
 [![Scale](https://img.shields.io/badge/Flagship%20Scale-1.035B%20Dual%20Pure--Visual-6D28D9)]()
-[![License](https://img.shields.io/badge/License-Apache--2.0-blue)]()
+[![License](https://img.shields.io/badge/License-Non--Commercial%20Research%20Only%20(No%20Patent%20Grant)-DC2626)](LICENSE)
 
 **KhromA** (`v0.4 / v0.5`) is an AI-native, error-resilient pure-RGB visual language protocol paired with **KhromA-ChainWave**, a strictly linear-time ($O(N)$) 2D neural architecture that operates directly on physical $4\times 4$ RGB pixel patches ($32\times 32$ glyphs = $128\times 128\times 3$ RGB canvases) with:
 
@@ -88,6 +88,13 @@ In our controlled 500-step iso-data ablation (`results/paper_ablation_results.js
 # multi-page streaming (~3.5e-6), O(1) step() equivalence, MAR Flow RGB & 1.035B scale:
 python src/verify_khroma_v4.py
 ```
+
+## License & Intellectual Property
+
+This repository is released under the **KhromA-ChainWave Non-Commercial Research License** ([`LICENSE`](LICENSE)):
+- **Permitted**: Free academic research, education, personal study, and scientific reproducibility with attribution to `kiraanon`.
+- **Prohibited without written authorization**: Any commercial use (paid API/SaaS, commercial product integration, commercial training/deployment).
+- **Patent Rights Reserved**: **No patent license is granted.** All patent and proprietary IP rights are expressly reserved by `kiraanon`.
 
 ## Paper & Citation
 

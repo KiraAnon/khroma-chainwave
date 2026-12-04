@@ -1,17 +1,40 @@
-Apache License
-Version 2.0, January 2004
-http://www.apache.org/licenses/
+KhromA-ChainWave Non-Commercial Research License (v1.0)
+Copyright (c) 2026 kiraanon. All rights reserved.
 
-Copyright 2026 kiraanon
+1. PERMITTED NON-COMMERCIAL RESEARCH USE
+Permission is hereby granted, free of charge, to any individual or academic/non-profit
+institution obtaining a copy of this software, model architectures, codebooks, training
+scripts, weights, and accompanying documentation (collectively, the "Materials"), to use,
+copy, modify, and reproduce the Materials STRICTLY for non-commercial academic research,
+education, personal study, and scientific reproducibility, subject to the following
+conditions:
+  (a) The above copyright notice, this license notice, and proper attribution to the
+      original author ("kiraanon") and the KhromA-ChainWave paper/repository MUST be
+      retained in all copies, derivative works, and publications.
+  (b) Any derivative works or modified versions distributed for non-commercial research
+      must clearly state all modifications and remain subject to this same Non-Commercial
+      Research License.
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+2. PROHIBITION ON COMMERCIAL USE
+Commercial use of any part of the Materials—including but not limited to selling,
+licensing, hosting as a paid API/SaaS/cloud service, integrating into commercial products
+or internal commercial production pipelines, or using outputs/weights for commercial
+revenue generation—is STRICTLY PROHIBITED without prior explicit written commercial
+authorization from the copyright holder (kiraanon).
 
-    http://www.apache.org/licenses/LICENSE-2.0
+3. NO PATENT LICENSE GRANTED / ALL PATENT RIGHTS RESERVED
+Nothing in this license grants, directly or by implication, estoppel, or otherwise, any
+license or right under any patent, patent application, or proprietary intellectual
+property rights held or filed by kiraanon covering KhromA visual protocols (v0.4/v0.5),
+KhromA-ChainWave 2D orthogonal wavefront architectures, Crystal Edge-Coupled Vaults, or
+Dual Pure-Visual output heads. All patent rights are expressly reserved by kiraanon.
+Commercial entities and third parties are prohibited from filing competing patents
+claiming the original inventions disclosed herein.
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+4. DISCLAIMER OF WARRANTY
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM USE OF THE MATERIALS.
+
+For commercial licensing or collaboration inquiries, please contact kiraanon via GitHub.
