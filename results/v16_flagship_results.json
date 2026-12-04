@@ -1,0 +1,21 @@
+{
+  "version": "KhromA-ChainWave v1.6",
+  "params_M": 9.0,
+  "train_sec": 545.2,
+  "hop1_node_acc": 100.0,
+  "hop2_verdict_acc": 100.0,
+  "hop2_key_acc": 100.0,
+  "valid_glyph_acc": 100.0,
+  "strict_crc_pass_pct": 100.0,
+  "full_exact_pct": 100.0,
+  "canvas_state_fro": 12.0,
+  "max_state_fro": 16.612,
+  "mean_chain_gamma": 0.1942,
+  "healing_50sample": {
+    "bad_before": 298,
+    "bad_after": 0,
+    "format_valid_pct": 100.0,
+    "glyph_semantic_exact_pct": 99.78,
+    "full_semantic_exact_pct": 96.0
+  }
+}

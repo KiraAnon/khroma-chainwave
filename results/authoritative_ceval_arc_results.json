@@ -1,0 +1,152 @@
+{
+  "khroma_v2_1h": {
+    "name": "KhromA-Chat v2.0 (135M, Pure RGB 2D Wavefront, 1h H200)",
+    "params_M": 134.98,
+    "ceval": {
+      "n": 1346,
+      "acc_norm_pct": 24.67,
+      "acc_letter_pct": 23.77,
+      "by_category": {
+        "Humanities": 24.9,
+        "Other": 26.3,
+        "STEM": 24.42,
+        "Social": 22.55
+      }
+    },
+    "arc_easy": {
+      "n": 500,
+      "acc_norm_pct": 28.0,
+      "acc_letter_pct": 24.2,
+      "by_category": {
+        "All": 28.0
+      }
+    }
+  },
+  "minimind2_104m": {
+    "name": "MiniMind2 (104M, Standard Transformer)",
+    "params_M": 104.03,
+    "ceval": {
+      "n": 1346,
+      "acc_norm_pct": 25.19,
+      "acc_letter_pct": 26.45,
+      "by_category": {
+        "Humanities": 26.85,
+        "Other": 23.44,
+        "STEM": 28.6,
+        "Social": 20.73
+      }
+    },
+    "arc_easy": {
+      "n": 500,
+      "acc_norm_pct": 26.6,
+      "acc_letter_pct": 24.8,
+      "by_category": {
+        "All": 26.6
+      }
+    }
+  },
+  "smollm2_135m": {
+    "name": "SmolLM2-135M-Instruct (135M, 2T Tokens)",
+    "params_M": 134.52,
+    "ceval": {
+      "n": 1346,
+      "acc_norm_pct": 27.04,
+      "acc_letter_pct": 23.33,
+      "by_category": {
+        "Humanities": 28.02,
+        "Other": 25.26,
+        "STEM": 28.37,
+        "Social": 26.55
+      }
+    },
+    "arc_easy": {
+      "n": 500,
+      "acc_norm_pct": 42.8,
+      "acc_letter_pct": 23.0,
+      "by_category": {
+        "All": 42.8
+      }
+    }
+  },
+  "khroma_v21_deep": {
+    "name": "KhromA-Chat v2.1-Deep (135M, Pure RGB 2D Wavefront, 3.5h H200)",
+    "params_M": 134.98,
+    "ceval": {
+      "n": 1346,
+      "acc_norm_pct": 25.85,
+      "acc_letter_pct": 23.63,
+      "by_category": {
+        "Humanities": 27.63,
+        "Other": 24.22,
+        "STEM": 25.58,
+        "Social": 26.91
+      }
+    },
+    "arc_easy": {
+      "n": 500,
+      "acc_norm_pct": 32.6,
+      "acc_letter_pct": 23.6,
+      "by_category": {
+        "All": 32.6
+      }
+    }
+  },
+  "khroma_v3_550m": {
+    "name": "KhromA-ChainWave v3.0 (0.55B, 1024-Glyph 2D Wavefront, 2.7h H200)",
+    "params_M": 548.48,
+    "ceval": {
+      "n": 1346,
+      "acc_norm_pct": 26.37,
+      "acc_letter_pct": 23.33,
+      "by_category": {
+        "Humanities": 25.68,
+        "Other": 27.08,
+        "STEM": 26.51,
+        "Social": 25.82
+      }
+    },
+    "arc_easy": {
+      "n": 500,
+      "acc_norm_pct": 30.4,
+      "acc_letter_pct": 26.2,
+      "by_category": {
+        "All": 30.4
+      }
+    }
+  },
+  "khroma_v41_1b_8h": {
+    "name": "KhromA-ChainWave v4.1 (1.035B, 8h H200 Base)",
+    "params_M": 1034.79,
+    "step": 3482,
+    "glyphs_seen": 456392704,
+    "ceval": {
+      "n": 1346,
+      "acc_norm_pct": 28.6,
+      "acc_letter_pct": 27.93
+    },
+    "arc_easy": {
+      "n": 500,
+      "acc_norm_pct": 26.8,
+      "acc_letter_pct": 23.2
+    }
+  },
+  "qwen25_1_5b_base": {
+    "name": "Qwen2.5-1.5B (1.54B, Transformer, 18T Tokens)",
+    "params_M": 1543.71,
+    "ceval": {
+      "n": 1346,
+      "acc_norm_pct": 41.68,
+      "acc_letter_pct": 67.83
+    },
+    "cmmlu": {
+      "n": 1340,
+      "acc_norm_pct": 43.73,
+      "acc_letter_pct": 66.19
+    },
+    "arc_easy": {
+      "n": 500,
+      "acc_norm_pct": 32.8,
+      "acc_letter_pct": 89.4
+    }
+  }
+}

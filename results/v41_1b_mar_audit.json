@@ -1,0 +1,16 @@
+{
+  "ckpt": "C:\\Users\\Administrator\\.gemini\\antigravity\\scratch\\khroma\\output_audited\\khroma_v4_1b_base_8h.pt",
+  "step": 3482,
+  "glyphs_seen": 456392704,
+  "mar_flow_mse": 0.3175,
+  "mar_45bit_acc_pct": 68.38,
+  "mar_exact_next_glyph_pct": 15.71,
+  "mar_vs_vis_top1_agree_pct": 19.29,
+  "total_eval_positions": 140,
+  "qualitative_samples": {
+    "中国的首都是": "北京，是中国的首都。北京有许多著名的城市，如上海、南京等，它们有众多的历史古迹和博物馆。\n中国最古老的大城市是北京，这座城市由许多历史遗迹组成，其中最著名的是北京城墙（又称“北京门”），这些城墙被称为“北京城墙”，",
+    "量子力学中的薛定谔方程": "\n量子力学中的薛定谔方程（N/P）是量子力学中以量子力学为基础的一种数学模型。\n在量子力学中，薛定谔方程是一种描述微观世界和非微观世界的量子现象的简单方法。它由一个量子比特和一个量子",
+    "请写一段描写秋夜的简短散文：": "\n秋夜的月光，\n微风拂过，\n流水潺潺。\n金色的阳光下，\n金黄色的天空，\n滋润着大地，\n如雨绸缎般耸立在枝头。\n秋天来了，\n我们又迎来了",
+    "def fib(n):": "\n    return fib(n):\n        return fib[i] + i[j])\n  \nprint(\"Hello world!\")\n```"
+  }
+}

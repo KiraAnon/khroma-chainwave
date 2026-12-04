@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npy
+*.parquet
+*.zip
+*.tar.gz
+*.log
+.DS_Store
+.env
+*.pem
